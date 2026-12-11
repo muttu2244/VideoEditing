@@ -1,0 +1,5 @@
+transcribing final.mp4 with faster-whisper 'small' (first run downloads the model) ...
+decoded 262.0s of audio
+
+658 words, 49 segments, speech ends at 261.42s of 262.02s
+wrote C:\Projects\VideoEditing\out\transcript.json and C:\Projects\VideoEditing\out\transcript.md

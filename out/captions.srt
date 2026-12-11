@@ -1,0 +1,266 @@
+1
+00:00:00,000 --> 00:00:04,320
+My name is Shivayogi and I have been
+into software development for more
+2
+00:00:04,360 --> 00:00:08,640
+than 20 years. Today, let's
+understand one of the most important
+3
+00:00:08,680 --> 00:00:13,060
+ideas behind fast large language
+model inference, the KV cache.
+4
+00:00:13,780 --> 00:00:17,160
+Imagine asking an AI assistant
+to continue a sentence.
+5
+00:00:18,080 --> 00:00:23,260
+It generates one token at a time. A
+token may be a word, part of a word,
+6
+00:00:23,520 --> 00:00:26,780
+or punctuation.
+To choose each next token,
+7
+00:00:27,000 --> 00:00:29,740
+the model looks back at the
+tokens that came before it.
+8
+00:00:30,000 --> 00:00:32,620
+Here is the problem.
+Without a cache,
+9
+00:00:33,180 --> 00:00:37,000
+the model repeatedly processes the
+earlier context as it generates
+10
+00:00:37,040 --> 00:00:40,400
+every new token.
+The longer the answer becomes,
+11
+00:00:40,880 --> 00:00:45,260
+the more repeated work it can do.
+To see how the KV cache helps,
+12
+00:00:45,600 --> 00:00:49,340
+let's look briefly at attention.
+At each transformer layer,
+13
+00:00:49,380 --> 00:00:53,900
+the model turns token information
+into three representations, a query,
+14
+00:00:54,160 --> 00:00:58,300
+a key, and a value.
+A simple way to think about them is,
+15
+00:00:58,500 --> 00:01:00,880
+the query asks what
+information is needed,
+16
+00:01:01,240 --> 00:01:03,340
+the keys help locate
+relevant information,
+17
+00:01:03,840 --> 00:01:05,720
+and the values carry
+that information.
+18
+00:01:06,380 --> 00:01:08,200
+When the model processes a token,
+19
+00:01:08,600 --> 00:01:12,200
+it calculates key and value
+representations for that token in
+20
+00:01:12,240 --> 00:01:16,340
+each attention layer. Because
+earlier tokens do not change during
+21
+00:01:16,380 --> 00:01:20,380
+ordinary left-to-right generation,
+their keys and values can be saved.
+22
+00:01:21,020 --> 00:01:25,560
+That saved collection is the key
+value cache, or KV cache. Now,
+23
+00:01:25,960 --> 00:01:27,800
+when the model creates
+the next token,
+24
+00:01:28,260 --> 00:01:31,940
+it calculates the new token's
+information and reuses the cached
+25
+00:01:31,980 --> 00:01:34,060
+keys and values from
+the previous tokens.
+26
+00:01:34,820 --> 00:01:38,520
+It does not need to rebuild those
+same representations from scratch.
+27
+00:01:39,300 --> 00:01:42,340
+Think of reading a long
+document while taking notes.
+28
+00:01:43,220 --> 00:01:45,800
+If you need to answer a
+question after every paragraph,
+29
+00:01:45,960 --> 00:01:48,240
+you could re-read the
+whole document each time,
+30
+00:01:48,680 --> 00:01:51,220
+or you could keep useful
+notes and refer to them.
+31
+00:01:51,840 --> 00:01:55,400
+The KV cache is like those notes
+for the attention mechanism.
+32
+00:01:56,100 --> 00:01:58,180
+It is not a copy of
+the original words.
+33
+00:01:58,500 --> 00:02:02,040
+It is model-generated information
+that helps the next step use the
+34
+00:02:02,080 --> 00:02:05,720
+context.
+The process looks like this. First,
+35
+00:02:06,260 --> 00:02:10,000
+the prompt is processed, and its
+key value entries are created.
+36
+00:02:10,620 --> 00:02:15,440
+Then the model generates a token.
+Its new key value entries are added
+37
+00:02:15,480 --> 00:02:19,740
+to the cache. The next token uses
+both the earlier cache and the
+38
+00:02:19,780 --> 00:02:23,880
+latest entry. This continues
+until the answer is complete.
+39
+00:02:24,600 --> 00:02:29,880
+The result is faster token-by-token
+generation because the model avoids
+40
+00:02:29,920 --> 00:02:33,880
+repeating some work. That can
+improve response speed and help
+41
+00:02:33,920 --> 00:02:37,420
+serve more requests efficiently.
+But there is a trade-off.
+42
+00:02:37,700 --> 00:02:41,440
+The cache uses memory.
+As the conversation gets longer,
+43
+00:02:41,840 --> 00:02:46,520
+the cache usually grows. Bigger
+batches and larger models also need
+44
+00:02:46,560 --> 00:02:51,880
+more cache memory. So KV cache can
+reduce repeated computation while
+45
+00:02:51,920 --> 00:02:55,320
+increasing the amount of memory
+needed during generation.
+46
+00:02:55,940 --> 00:02:59,520
+This is why inference systems
+use different cache strategies.
+47
+00:03:00,220 --> 00:03:02,360
+A dynamic cache grows
+as tokens arrive.
+48
+00:03:03,040 --> 00:03:07,160
+A static cache reserves a set
+amount of space in advance.
+49
+00:03:07,880 --> 00:03:11,860
+Sliding window approaches keep only
+a recent section for models designed
+50
+00:03:11,900 --> 00:03:17,840
+to work that way. Some systems also
+compress or offload cache data to
+51
+00:03:17,880 --> 00:03:19,940
+balance memory, speed, and quality.
+52
+00:03:20,460 --> 00:03:22,500
+These approaches have
+different trade-offs.
+53
+00:03:22,980 --> 00:03:26,500
+So there is no single best setting
+for every model or workload.
+54
+00:03:27,200 --> 00:03:31,880
+Another way to reduce cache size is
+to change how attention heads share
+55
+00:03:31,920 --> 00:03:36,840
+keys and values. For example,
+grouped query attention lets groups
+56
+00:03:36,880 --> 00:03:39,740
+of query heads share
+fewer key value heads.
+57
+00:03:40,240 --> 00:03:44,220
+This can lower memory use while the
+model's quality depends on how it
+58
+00:03:44,260 --> 00:03:48,340
+was designed and trained.
+So remember the main idea.
+59
+00:03:49,060 --> 00:03:53,360
+The KV cache stores keys and
+values from previous tokens so an
+60
+00:03:53,400 --> 00:03:57,040
+autoregressive model can reuse them
+while generating the next token.
+61
+00:03:57,620 --> 00:03:59,680
+It helps reduce
+repeated computation,
+62
+00:03:59,900 --> 00:04:02,700
+but it consumes memory
+that grows with context.
+63
+00:04:03,320 --> 00:04:06,580
+The next time you see a language
+model generate a long answer.
+64
+00:04:06,620 --> 00:04:11,380
+Remember that behind each new token
+is a growing set of cached context
+65
+00:04:11,420 --> 00:04:14,760
+helping the model keep going.
+I'm Shivayogi.
+66
+00:04:15,400 --> 00:04:17,980
+If this made KV cache
+easier to understand,
+67
+00:04:18,340 --> 00:04:21,520
+follow for more practical AI and
+software engineering explainers.

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- Overlay that replaces the looping webcam inset in the rebuilt section.
+     Rendered at exactly 462x402 with a transparent background and overlaid at
+     x=1392 y=612. Two parts:
+       1. a small opaque patch where the "PRESENTER" label was, relabelled,
+          because that corner's background varies from #0a1423 to #030810 and a
+          flat fill across the whole area would show as a seam;
+       2. an opaque panel exactly over the webcam photo (449x263, rounded),
+          styled like the deck's own panels so it reads as part of the design. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: 462px 402px; margin: 0; }
+  html, body { margin: 0; padding: 0; width: 462px; height: 402px;
+               background: transparent; overflow: hidden; }
+  body { font-family: "Segoe UI", Arial, sans-serif; position: relative; }
+
+  .labelpatch {
+    position: absolute; left: 336px; top: 0; width: 126px; height: 32px;
+    background: #0a1423;
+    display: flex; align-items: center; justify-content: flex-end;
+    padding-right: 7px; box-sizing: border-box;
+  }
+  .labelpatch span {
+    color: #7fdcc0; font-size: 13px; font-weight: 600;
+    letter-spacing: 4px; opacity: 0.85;
+  }
+
+  .panel {
+    position: absolute; left: 6px; top: 133px; width: 449px; height: 263px;
+    box-sizing: border-box; border-radius: 16px;
+    background: #0c1a2d;
+    border: 1px solid rgba(127, 220, 192, 0.28);
+    padding: 24px 26px;
+  }
+  .eyebrow {
+    color: #7fdcc0; font-size: 13px; font-weight: 600;
+    letter-spacing: 3.5px; opacity: 0.9;
+  }
+  .tiles { display: flex; gap: 12px; margin-top: 34px; }
+  .tile { width: 46px; height: 60px; border-radius: 10px; }
+  .a { background: #e8a33d; }
+  .b { background: #7fdcc0; }
+  .c { background: #e8a33d; opacity: 0.55; }
+  .d { background: #7fdcc0; opacity: 0.55; }
+  .e { background: #2c3f5c; }
+  .caption {
+    margin-top: 30px; color: #9aa8b8; font-size: 22px; line-height: 1.35;
+  }
+</style>
+</head>
+<body>
+  <div class="labelpatch"><span>KV CACHE</span></div>
+
+  <div class="panel">
+    <div class="eyebrow">CONTEXT SO FAR</div>
+    <div class="tiles">
+      <div class="tile a"></div>
+      <div class="tile b"></div>
+      <div class="tile c"></div>
+      <div class="tile d"></div>
+      <div class="tile e"></div>
+    </div>
+    <div class="caption">Kept for the next token</div>
+  </div>
+</body>
+</html>

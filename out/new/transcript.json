@@ -1,0 +1,3009 @@
+{
+  "source": "WIN_20261207_00_43_07_Pro.mp4",
+  "language": "en",
+  "language_probability": 0.973,
+  "duration": 133.61,
+  "model": "small",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.98,
+      "end": 7.1,
+      "text": "Hello everyone someone built a small experiment can a group of AI agents",
+      "words": [
+        {
+          "word": " Hello",
+          "start": 0.98,
+          "end": 1.54
+        },
+        {
+          "word": " everyone",
+          "start": 1.54,
+          "end": 1.96
+        },
+        {
+          "word": " someone",
+          "start": 1.96,
+          "end": 3.38
+        },
+        {
+          "word": " built",
+          "start": 3.38,
+          "end": 3.74
+        },
+        {
+          "word": " a",
+          "start": 3.74,
+          "end": 3.9
+        },
+        {
+          "word": " small",
+          "start": 3.9,
+          "end": 4.12
+        },
+        {
+          "word": " experiment",
+          "start": 4.12,
+          "end": 4.72
+        },
+        {
+          "word": " can",
+          "start": 4.72,
+          "end": 5.68
+        },
+        {
+          "word": " a",
+          "start": 5.68,
+          "end": 5.82
+        },
+        {
+          "word": " group",
+          "start": 5.82,
+          "end": 6.1
+        },
+        {
+          "word": " of",
+          "start": 6.1,
+          "end": 6.34
+        },
+        {
+          "word": " AI",
+          "start": 6.34,
+          "end": 6.54
+        },
+        {
+          "word": " agents",
+          "start": 6.54,
+          "end": 7.1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.94,
+      "end": 13.12,
+      "text": "In improve the their own setup without a human writing the code. I",
+      "words": [
+        {
+          "word": " In",
+          "start": 7.94,
+          "end": 8.52
+        },
+        {
+          "word": " improve",
+          "start": 8.52,
+          "end": 8.92
+        },
+        {
+          "word": " the",
+          "start": 8.92,
+          "end": 9.26
+        },
+        {
+          "word": " their",
+          "start": 9.26,
+          "end": 9.68
+        },
+        {
+          "word": " own",
+          "start": 9.68,
+          "end": 9.9
+        },
+        {
+          "word": " setup",
+          "start": 9.9,
+          "end": 10.22
+        },
+        {
+          "word": " without",
+          "start": 10.22,
+          "end": 10.62
+        },
+        {
+          "word": " a",
+          "start": 10.62,
+          "end": 10.78
+        },
+        {
+          "word": " human",
+          "start": 10.78,
+          "end": 11.02
+        },
+        {
+          "word": " writing",
+          "start": 11.02,
+          "end": 11.42
+        },
+        {
+          "word": " the",
+          "start": 11.42,
+          "end": 11.64
+        },
+        {
+          "word": " code.",
+          "start": 11.64,
+          "end": 11.94
+        },
+        {
+          "word": " I",
+          "start": 12.32,
+          "end": 13.12
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 13.12,
+      "end": 22.08,
+      "text": "Read the write-up here. It is in simple words a score on 27 tasks. The agents never saw",
+      "words": [
+        {
+          "word": " Read",
+          "start": 13.12,
+          "end": 13.26
+        },
+        {
+          "word": " the",
+          "start": 13.26,
+          "end": 13.46
+        },
+        {
+          "word": " write",
+          "start": 13.46,
+          "end": 13.6
+        },
+        {
+          "word": "-up",
+          "start": 13.6,
+          "end": 13.88
+        },
+        {
+          "word": " here.",
+          "start": 13.88,
+          "end": 14.54
+        },
+        {
+          "word": " It",
+          "start": 14.68,
+          "end": 14.74
+        },
+        {
+          "word": " is",
+          "start": 14.74,
+          "end": 14.9
+        },
+        {
+          "word": " in",
+          "start": 14.9,
+          "end": 15.02
+        },
+        {
+          "word": " simple",
+          "start": 15.02,
+          "end": 15.32
+        },
+        {
+          "word": " words",
+          "start": 15.32,
+          "end": 15.76
+        },
+        {
+          "word": " a",
+          "start": 15.76,
+          "end": 16.8
+        },
+        {
+          "word": " score",
+          "start": 18.4,
+          "end": 18.72
+        },
+        {
+          "word": " on",
+          "start": 18.72,
+          "end": 18.94
+        },
+        {
+          "word": " 27",
+          "start": 18.94,
+          "end": 19.34
+        },
+        {
+          "word": " tasks.",
+          "start": 19.34,
+          "end": 20.02
+        },
+        {
+          "word": " The",
+          "start": 20.26,
+          "end": 20.56
+        },
+        {
+          "word": " agents",
+          "start": 20.56,
+          "end": 20.96
+        },
+        {
+          "word": " never",
+          "start": 20.96,
+          "end": 21.62
+        },
+        {
+          "word": " saw",
+          "start": 21.62,
+          "end": 22.08
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 24.22,
+      "end": 28.44,
+      "text": "31% was the score",
+      "words": [
+        {
+          "word": " 31",
+          "start": 24.22,
+          "end": 25.42
+        },
+        {
+          "word": "%",
+          "start": 25.42,
+          "end": 25.98
+        },
+        {
+          "word": " was",
+          "start": 25.98,
+          "end": 27.16
+        },
+        {
+          "word": " the",
+          "start": 27.16,
+          "end": 27.56
+        },
+        {
+          "word": " score",
+          "start": 27.56,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 29.32,
+      "end": 32.36,
+      "text": "before they used the Swam and",
+      "words": [
+        {
+          "word": " before",
+          "start": 29.32,
+          "end": 29.74
+        },
+        {
+          "word": " they",
+          "start": 29.74,
+          "end": 30.32
+        },
+        {
+          "word": " used",
+          "start": 30.32,
+          "end": 31.3
+        },
+        {
+          "word": " the",
+          "start": 31.3,
+          "end": 31.54
+        },
+        {
+          "word": " Swam",
+          "start": 31.54,
+          "end": 31.96
+        },
+        {
+          "word": " and",
+          "start": 31.96,
+          "end": 32.36
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 32.36,
+      "end": 33.18,
+      "text": "and",
+      "words": [
+        {
+          "word": " and",
+          "start": 32.36,
+          "end": 33.18
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 33.86,
+      "end": 37.76,
+      "text": "After two days after using the Swam it was 42%",
+      "words": [
+        {
+          "word": " After",
+          "start": 33.86,
+          "end": 34.5
+        },
+        {
+          "word": " two",
+          "start": 34.5,
+          "end": 35.06
+        },
+        {
+          "word": " days",
+          "start": 35.06,
+          "end": 35.26
+        },
+        {
+          "word": " after",
+          "start": 35.26,
+          "end": 35.52
+        },
+        {
+          "word": " using",
+          "start": 35.52,
+          "end": 35.84
+        },
+        {
+          "word": " the",
+          "start": 35.84,
+          "end": 36.0
+        },
+        {
+          "word": " Swam",
+          "start": 36.0,
+          "end": 36.3
+        },
+        {
+          "word": " it",
+          "start": 36.3,
+          "end": 36.48
+        },
+        {
+          "word": " was",
+          "start": 36.48,
+          "end": 36.72
+        },
+        {
+          "word": " 42",
+          "start": 36.72,
+          "end": 37.32
+        },
+        {
+          "word": "%",
+          "start": 37.32,
+          "end": 37.76
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 38.48,
+      "end": 43.02,
+      "text": "So the score moving from 31% to 42%",
+      "words": [
+        {
+          "word": " So",
+          "start": 38.48,
+          "end": 38.96
+        },
+        {
+          "word": " the",
+          "start": 38.96,
+          "end": 39.14
+        },
+        {
+          "word": " score",
+          "start": 39.14,
+          "end": 39.5
+        },
+        {
+          "word": " moving",
+          "start": 39.5,
+          "end": 40.26
+        },
+        {
+          "word": " from",
+          "start": 40.26,
+          "end": 40.6
+        },
+        {
+          "word": " 31",
+          "start": 40.6,
+          "end": 41.26
+        },
+        {
+          "word": "%",
+          "start": 41.26,
+          "end": 41.68
+        },
+        {
+          "word": " to",
+          "start": 41.68,
+          "end": 41.92
+        },
+        {
+          "word": " 42",
+          "start": 41.92,
+          "end": 42.32
+        },
+        {
+          "word": "%",
+          "start": 42.32,
+          "end": 43.02
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 43.02,
+      "end": 47.4,
+      "text": "Still short, of course, there was a space for improvement",
+      "words": [
+        {
+          "word": " Still",
+          "start": 43.02,
+          "end": 44.0
+        },
+        {
+          "word": " short,",
+          "start": 44.0,
+          "end": 44.38
+        },
+        {
+          "word": " of",
+          "start": 44.62,
+          "end": 44.94
+        },
+        {
+          "word": " course,",
+          "start": 44.94,
+          "end": 45.24
+        },
+        {
+          "word": " there",
+          "start": 45.34,
+          "end": 45.7
+        },
+        {
+          "word": " was",
+          "start": 45.7,
+          "end": 45.94
+        },
+        {
+          "word": " a",
+          "start": 45.94,
+          "end": 46.14
+        },
+        {
+          "word": " space",
+          "start": 46.14,
+          "end": 46.68
+        },
+        {
+          "word": " for",
+          "start": 46.68,
+          "end": 46.98
+        },
+        {
+          "word": " improvement",
+          "start": 46.98,
+          "end": 47.4
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 48.26,
+      "end": 50.12,
+      "text": "The setup looks like this",
+      "words": [
+        {
+          "word": " The",
+          "start": 48.26,
+          "end": 48.9
+        },
+        {
+          "word": " setup",
+          "start": 48.9,
+          "end": 49.2
+        },
+        {
+          "word": " looks",
+          "start": 49.2,
+          "end": 49.48
+        },
+        {
+          "word": " like",
+          "start": 49.48,
+          "end": 49.78
+        },
+        {
+          "word": " this",
+          "start": 49.78,
+          "end": 50.12
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 50.12,
+      "end": 57.5,
+      "text": "The 10 AI agents work together for two days. They shared one message board. They could read each other's post",
+      "words": [
+        {
+          "word": " The",
+          "start": 50.12,
+          "end": 50.96
+        },
+        {
+          "word": " 10",
+          "start": 50.96,
+          "end": 51.2
+        },
+        {
+          "word": " AI",
+          "start": 51.2,
+          "end": 51.42
+        },
+        {
+          "word": " agents",
+          "start": 51.42,
+          "end": 51.8
+        },
+        {
+          "word": " work",
+          "start": 51.8,
+          "end": 52.06
+        },
+        {
+          "word": " together",
+          "start": 52.06,
+          "end": 52.5
+        },
+        {
+          "word": " for",
+          "start": 52.5,
+          "end": 52.74
+        },
+        {
+          "word": " two",
+          "start": 52.74,
+          "end": 52.96
+        },
+        {
+          "word": " days.",
+          "start": 52.96,
+          "end": 53.26
+        },
+        {
+          "word": " They",
+          "start": 53.3,
+          "end": 53.94
+        },
+        {
+          "word": " shared",
+          "start": 53.94,
+          "end": 54.28
+        },
+        {
+          "word": " one",
+          "start": 54.28,
+          "end": 54.52
+        },
+        {
+          "word": " message",
+          "start": 54.52,
+          "end": 54.88
+        },
+        {
+          "word": " board.",
+          "start": 54.88,
+          "end": 55.24
+        },
+        {
+          "word": " They",
+          "start": 55.42,
+          "end": 55.74
+        },
+        {
+          "word": " could",
+          "start": 55.74,
+          "end": 55.94
+        },
+        {
+          "word": " read",
+          "start": 55.94,
+          "end": 56.24
+        },
+        {
+          "word": " each",
+          "start": 56.24,
+          "end": 56.9
+        },
+        {
+          "word": " other's",
+          "start": 56.9,
+          "end": 57.24
+        },
+        {
+          "word": " post",
+          "start": 57.24,
+          "end": 57.5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 58.3,
+      "end": 63.04,
+      "text": "They had one rule a change only gets merged if it passes a test",
+      "words": [
+        {
+          "word": " They",
+          "start": 58.3,
+          "end": 58.78
+        },
+        {
+          "word": " had",
+          "start": 58.78,
+          "end": 59.02
+        },
+        {
+          "word": " one",
+          "start": 59.02,
+          "end": 59.34
+        },
+        {
+          "word": " rule",
+          "start": 59.34,
+          "end": 59.66
+        },
+        {
+          "word": " a",
+          "start": 59.66,
+          "end": 60.0
+        },
+        {
+          "word": " change",
+          "start": 60.0,
+          "end": 60.22
+        },
+        {
+          "word": " only",
+          "start": 60.22,
+          "end": 60.52
+        },
+        {
+          "word": " gets",
+          "start": 60.52,
+          "end": 60.84
+        },
+        {
+          "word": " merged",
+          "start": 60.84,
+          "end": 61.16
+        },
+        {
+          "word": " if",
+          "start": 61.16,
+          "end": 61.88
+        },
+        {
+          "word": " it",
+          "start": 61.88,
+          "end": 62.12
+        },
+        {
+          "word": " passes",
+          "start": 62.12,
+          "end": 62.44
+        },
+        {
+          "word": " a",
+          "start": 62.44,
+          "end": 62.74
+        },
+        {
+          "word": " test",
+          "start": 62.74,
+          "end": 63.04
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 63.04,
+      "end": 66.16,
+      "text": "No human wrote the fixes the agents",
+      "words": [
+        {
+          "word": " No",
+          "start": 63.04,
+          "end": 64.06
+        },
+        {
+          "word": " human",
+          "start": 64.06,
+          "end": 64.4
+        },
+        {
+          "word": " wrote",
+          "start": 64.4,
+          "end": 64.68
+        },
+        {
+          "word": " the",
+          "start": 64.68,
+          "end": 64.88
+        },
+        {
+          "word": " fixes",
+          "start": 64.88,
+          "end": 65.2
+        },
+        {
+          "word": " the",
+          "start": 65.2,
+          "end": 65.74
+        },
+        {
+          "word": " agents",
+          "start": 65.74,
+          "end": 66.16
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 66.9,
+      "end": 72.28,
+      "text": "Proposed 27 changes only three were merged in total. They were",
+      "words": [
+        {
+          "word": " Proposed",
+          "start": 66.9,
+          "end": 67.42
+        },
+        {
+          "word": " 27",
+          "start": 67.42,
+          "end": 67.92
+        },
+        {
+          "word": " changes",
+          "start": 67.92,
+          "end": 68.34
+        },
+        {
+          "word": " only",
+          "start": 68.34,
+          "end": 68.82
+        },
+        {
+          "word": " three",
+          "start": 68.82,
+          "end": 69.12
+        },
+        {
+          "word": " were",
+          "start": 69.12,
+          "end": 69.36
+        },
+        {
+          "word": " merged",
+          "start": 69.36,
+          "end": 69.82
+        },
+        {
+          "word": " in",
+          "start": 69.82,
+          "end": 70.6
+        },
+        {
+          "word": " total.",
+          "start": 70.6,
+          "end": 70.96
+        },
+        {
+          "word": " They",
+          "start": 71.24,
+          "end": 71.92
+        },
+        {
+          "word": " were",
+          "start": 71.92,
+          "end": 72.28
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 73.88,
+      "end": 75.0,
+      "text": "676 posts",
+      "words": [
+        {
+          "word": " 676",
+          "start": 73.88,
+          "end": 74.56
+        },
+        {
+          "word": " posts",
+          "start": 74.56,
+          "end": 75.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 76.56,
+      "end": 78.94,
+      "text": "Finally the results it looks like this",
+      "words": [
+        {
+          "word": " Finally",
+          "start": 76.56,
+          "end": 77.24
+        },
+        {
+          "word": " the",
+          "start": 77.24,
+          "end": 77.52
+        },
+        {
+          "word": " results",
+          "start": 77.52,
+          "end": 77.92
+        },
+        {
+          "word": " it",
+          "start": 77.92,
+          "end": 78.1
+        },
+        {
+          "word": " looks",
+          "start": 78.1,
+          "end": 78.38
+        },
+        {
+          "word": " like",
+          "start": 78.38,
+          "end": 78.64
+        },
+        {
+          "word": " this",
+          "start": 78.64,
+          "end": 78.94
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 78.94,
+      "end": 84.7,
+      "text": "Their score on 27 unseen tasks went from 31% to 42%",
+      "words": [
+        {
+          "word": " Their",
+          "start": 78.94,
+          "end": 79.98
+        },
+        {
+          "word": " score",
+          "start": 79.98,
+          "end": 80.74
+        },
+        {
+          "word": " on",
+          "start": 80.74,
+          "end": 81.0
+        },
+        {
+          "word": " 27",
+          "start": 81.0,
+          "end": 81.34
+        },
+        {
+          "word": " unseen",
+          "start": 81.34,
+          "end": 81.88
+        },
+        {
+          "word": " tasks",
+          "start": 81.88,
+          "end": 82.34
+        },
+        {
+          "word": " went",
+          "start": 82.34,
+          "end": 82.62
+        },
+        {
+          "word": " from",
+          "start": 82.62,
+          "end": 82.88
+        },
+        {
+          "word": " 31",
+          "start": 82.88,
+          "end": 83.24
+        },
+        {
+          "word": "%",
+          "start": 83.24,
+          "end": 83.66
+        },
+        {
+          "word": " to",
+          "start": 83.66,
+          "end": 83.88
+        },
+        {
+          "word": " 42",
+          "start": 83.88,
+          "end": 84.22
+        },
+        {
+          "word": "%",
+          "start": 84.22,
+          "end": 84.7
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 85.74,
+      "end": 87.76,
+      "text": "The best single idea",
+      "words": [
+        {
+          "word": " The",
+          "start": 85.74,
+          "end": 86.38
+        },
+        {
+          "word": " best",
+          "start": 86.38,
+          "end": 86.82
+        },
+        {
+          "word": " single",
+          "start": 86.82,
+          "end": 87.4
+        },
+        {
+          "word": " idea",
+          "start": 87.4,
+          "end": 87.76
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 88.3,
+      "end": 94.14,
+      "text": "Scored 60% but it failed by one test run. So it never got merged a",
+      "words": [
+        {
+          "word": " Scored",
+          "start": 88.3,
+          "end": 88.82
+        },
+        {
+          "word": " 60",
+          "start": 88.82,
+          "end": 89.26
+        },
+        {
+          "word": "%",
+          "start": 89.26,
+          "end": 89.68
+        },
+        {
+          "word": " but",
+          "start": 89.68,
+          "end": 90.2
+        },
+        {
+          "word": " it",
+          "start": 90.2,
+          "end": 90.44
+        },
+        {
+          "word": " failed",
+          "start": 90.44,
+          "end": 90.86
+        },
+        {
+          "word": " by",
+          "start": 90.86,
+          "end": 91.44
+        },
+        {
+          "word": " one",
+          "start": 91.44,
+          "end": 91.66
+        },
+        {
+          "word": " test",
+          "start": 91.66,
+          "end": 91.94
+        },
+        {
+          "word": " run.",
+          "start": 91.94,
+          "end": 92.18
+        },
+        {
+          "word": " So",
+          "start": 92.8,
+          "end": 92.82
+        },
+        {
+          "word": " it",
+          "start": 92.82,
+          "end": 92.96
+        },
+        {
+          "word": " never",
+          "start": 92.96,
+          "end": 93.2
+        },
+        {
+          "word": " got",
+          "start": 93.2,
+          "end": 93.42
+        },
+        {
+          "word": " merged",
+          "start": 93.42,
+          "end": 93.82
+        },
+        {
+          "word": " a",
+          "start": 93.82,
+          "end": 94.14
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 95.18,
+      "end": 100.46,
+      "text": "Normal rule using the same model score 63% so Swam did not beat it",
+      "words": [
+        {
+          "word": " Normal",
+          "start": 95.18,
+          "end": 95.48
+        },
+        {
+          "word": " rule",
+          "start": 95.48,
+          "end": 95.82
+        },
+        {
+          "word": " using",
+          "start": 95.82,
+          "end": 96.22
+        },
+        {
+          "word": " the",
+          "start": 96.22,
+          "end": 96.5
+        },
+        {
+          "word": " same",
+          "start": 96.5,
+          "end": 97.0
+        },
+        {
+          "word": " model",
+          "start": 97.0,
+          "end": 97.4
+        },
+        {
+          "word": " score",
+          "start": 97.4,
+          "end": 97.84
+        },
+        {
+          "word": " 63",
+          "start": 97.84,
+          "end": 98.4
+        },
+        {
+          "word": "%",
+          "start": 98.4,
+          "end": 98.84
+        },
+        {
+          "word": " so",
+          "start": 98.84,
+          "end": 99.14
+        },
+        {
+          "word": " Swam",
+          "start": 99.14,
+          "end": 99.46
+        },
+        {
+          "word": " did",
+          "start": 99.46,
+          "end": 99.66
+        },
+        {
+          "word": " not",
+          "start": 99.66,
+          "end": 99.88
+        },
+        {
+          "word": " beat",
+          "start": 99.88,
+          "end": 100.14
+        },
+        {
+          "word": " it",
+          "start": 100.14,
+          "end": 100.46
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 101.46,
+      "end": 107.86,
+      "text": "So what went wrong scores move by about 5.6% on their own small wins were often just noise",
+      "words": [
+        {
+          "word": " So",
+          "start": 101.46,
+          "end": 102.1
+        },
+        {
+          "word": " what",
+          "start": 102.1,
+          "end": 102.32
+        },
+        {
+          "word": " went",
+          "start": 102.32,
+          "end": 102.5
+        },
+        {
+          "word": " wrong",
+          "start": 102.5,
+          "end": 102.78
+        },
+        {
+          "word": " scores",
+          "start": 102.78,
+          "end": 103.1
+        },
+        {
+          "word": " move",
+          "start": 103.1,
+          "end": 103.64
+        },
+        {
+          "word": " by",
+          "start": 103.64,
+          "end": 103.88
+        },
+        {
+          "word": " about",
+          "start": 103.88,
+          "end": 104.1
+        },
+        {
+          "word": " 5",
+          "start": 104.1,
+          "end": 104.36
+        },
+        {
+          "word": ".6",
+          "start": 104.36,
+          "end": 104.72
+        },
+        {
+          "word": "%",
+          "start": 104.72,
+          "end": 105.08
+        },
+        {
+          "word": " on",
+          "start": 105.08,
+          "end": 105.32
+        },
+        {
+          "word": " their",
+          "start": 105.32,
+          "end": 105.48
+        },
+        {
+          "word": " own",
+          "start": 105.48,
+          "end": 105.72
+        },
+        {
+          "word": " small",
+          "start": 105.72,
+          "end": 106.3
+        },
+        {
+          "word": " wins",
+          "start": 106.3,
+          "end": 106.62
+        },
+        {
+          "word": " were",
+          "start": 106.62,
+          "end": 106.86
+        },
+        {
+          "word": " often",
+          "start": 106.86,
+          "end": 107.2
+        },
+        {
+          "word": " just",
+          "start": 107.2,
+          "end": 107.44
+        },
+        {
+          "word": " noise",
+          "start": 107.44,
+          "end": 107.86
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 107.86,
+      "end": 111.28,
+      "text": "Three to four agents was enough more agents did not help",
+      "words": [
+        {
+          "word": " Three",
+          "start": 107.86,
+          "end": 108.52
+        },
+        {
+          "word": " to",
+          "start": 108.52,
+          "end": 108.66
+        },
+        {
+          "word": " four",
+          "start": 108.66,
+          "end": 108.88
+        },
+        {
+          "word": " agents",
+          "start": 108.88,
+          "end": 109.18
+        },
+        {
+          "word": " was",
+          "start": 109.18,
+          "end": 109.46
+        },
+        {
+          "word": " enough",
+          "start": 109.46,
+          "end": 109.76
+        },
+        {
+          "word": " more",
+          "start": 109.76,
+          "end": 110.24
+        },
+        {
+          "word": " agents",
+          "start": 110.24,
+          "end": 110.56
+        },
+        {
+          "word": " did",
+          "start": 110.56,
+          "end": 110.76
+        },
+        {
+          "word": " not",
+          "start": 110.76,
+          "end": 110.94
+        },
+        {
+          "word": " help",
+          "start": 110.94,
+          "end": 111.28
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 111.28,
+      "end": 114.8,
+      "text": "So what is the final take away from this is",
+      "words": [
+        {
+          "word": " So",
+          "start": 111.28,
+          "end": 111.72
+        },
+        {
+          "word": " what",
+          "start": 111.72,
+          "end": 112.74
+        },
+        {
+          "word": " is",
+          "start": 112.74,
+          "end": 112.86
+        },
+        {
+          "word": " the",
+          "start": 112.86,
+          "end": 112.96
+        },
+        {
+          "word": " final",
+          "start": 112.96,
+          "end": 113.26
+        },
+        {
+          "word": " take",
+          "start": 113.26,
+          "end": 113.6
+        },
+        {
+          "word": " away",
+          "start": 113.6,
+          "end": 113.82
+        },
+        {
+          "word": " from",
+          "start": 113.82,
+          "end": 114.08
+        },
+        {
+          "word": " this",
+          "start": 114.08,
+          "end": 114.38
+        },
+        {
+          "word": " is",
+          "start": 114.38,
+          "end": 114.8
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 118.26,
+      "end": 121.26,
+      "text": "No matter how many agents you have",
+      "words": [
+        {
+          "word": " No",
+          "start": 118.26,
+          "end": 118.74
+        },
+        {
+          "word": " matter",
+          "start": 118.74,
+          "end": 118.98
+        },
+        {
+          "word": " how",
+          "start": 118.98,
+          "end": 119.28
+        },
+        {
+          "word": " many",
+          "start": 119.28,
+          "end": 119.52
+        },
+        {
+          "word": " agents",
+          "start": 119.52,
+          "end": 120.24
+        },
+        {
+          "word": " you",
+          "start": 120.24,
+          "end": 120.8
+        },
+        {
+          "word": " have",
+          "start": 120.8,
+          "end": 121.26
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 122.5,
+      "end": 126.2,
+      "text": "Agents is not the answer a clear rule for what the",
+      "words": [
+        {
+          "word": " Agents",
+          "start": 122.5,
+          "end": 123.1
+        },
+        {
+          "word": " is",
+          "start": 123.1,
+          "end": 123.3
+        },
+        {
+          "word": " not",
+          "start": 123.3,
+          "end": 123.5
+        },
+        {
+          "word": " the",
+          "start": 123.5,
+          "end": 123.74
+        },
+        {
+          "word": " answer",
+          "start": 123.74,
+          "end": 123.96
+        },
+        {
+          "word": " a",
+          "start": 123.96,
+          "end": 124.26
+        },
+        {
+          "word": " clear",
+          "start": 124.26,
+          "end": 124.5
+        },
+        {
+          "word": " rule",
+          "start": 124.5,
+          "end": 124.84
+        },
+        {
+          "word": " for",
+          "start": 124.84,
+          "end": 125.22
+        },
+        {
+          "word": " what",
+          "start": 125.22,
+          "end": 125.84
+        },
+        {
+          "word": " the",
+          "start": 125.84,
+          "end": 126.2
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 127.1,
+      "end": 132.8,
+      "text": "Counts has done what counts has done it matters most more than the number of focus. Thank you",
+      "words": [
+        {
+          "word": " Counts",
+          "start": 127.1,
+          "end": 127.7
+        },
+        {
+          "word": " has",
+          "start": 127.7,
+          "end": 127.82
+        },
+        {
+          "word": " done",
+          "start": 127.82,
+          "end": 128.18
+        },
+        {
+          "word": " what",
+          "start": 128.18,
+          "end": 128.48
+        },
+        {
+          "word": " counts",
+          "start": 128.48,
+          "end": 128.8
+        },
+        {
+          "word": " has",
+          "start": 128.8,
+          "end": 128.96
+        },
+        {
+          "word": " done",
+          "start": 128.96,
+          "end": 129.16
+        },
+        {
+          "word": " it",
+          "start": 129.16,
+          "end": 129.34
+        },
+        {
+          "word": " matters",
+          "start": 129.34,
+          "end": 129.66
+        },
+        {
+          "word": " most",
+          "start": 129.66,
+          "end": 130.06
+        },
+        {
+          "word": " more",
+          "start": 130.06,
+          "end": 130.62
+        },
+        {
+          "word": " than",
+          "start": 130.62,
+          "end": 130.84
+        },
+        {
+          "word": " the",
+          "start": 130.84,
+          "end": 130.94
+        },
+        {
+          "word": " number",
+          "start": 130.94,
+          "end": 131.14
+        },
+        {
+          "word": " of",
+          "start": 131.14,
+          "end": 131.3
+        },
+        {
+          "word": " focus.",
+          "start": 131.3,
+          "end": 131.64
+        },
+        {
+          "word": " Thank",
+          "start": 131.92,
+          "end": 132.48
+        },
+        {
+          "word": " you",
+          "start": 132.48,
+          "end": 132.8
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": " Hello",
+      "start": 0.98,
+      "end": 1.54
+    },
+    {
+      "word": " everyone",
+      "start": 1.54,
+      "end": 1.96
+    },
+    {
+      "word": " someone",
+      "start": 1.96,
+      "end": 3.38
+    },
+    {
+      "word": " built",
+      "start": 3.38,
+      "end": 3.74
+    },
+    {
+      "word": " a",
+      "start": 3.74,
+      "end": 3.9
+    },
+    {
+      "word": " small",
+      "start": 3.9,
+      "end": 4.12
+    },
+    {
+      "word": " experiment",
+      "start": 4.12,
+      "end": 4.72
+    },
+    {
+      "word": " can",
+      "start": 4.72,
+      "end": 5.68
+    },
+    {
+      "word": " a",
+      "start": 5.68,
+      "end": 5.82
+    },
+    {
+      "word": " group",
+      "start": 5.82,
+      "end": 6.1
+    },
+    {
+      "word": " of",
+      "start": 6.1,
+      "end": 6.34
+    },
+    {
+      "word": " AI",
+      "start": 6.34,
+      "end": 6.54
+    },
+    {
+      "word": " agents",
+      "start": 6.54,
+      "end": 7.1
+    },
+    {
+      "word": " In",
+      "start": 7.94,
+      "end": 8.52
+    },
+    {
+      "word": " improve",
+      "start": 8.52,
+      "end": 8.92
+    },
+    {
+      "word": " the",
+      "start": 8.92,
+      "end": 9.26
+    },
+    {
+      "word": " their",
+      "start": 9.26,
+      "end": 9.68
+    },
+    {
+      "word": " own",
+      "start": 9.68,
+      "end": 9.9
+    },
+    {
+      "word": " setup",
+      "start": 9.9,
+      "end": 10.22
+    },
+    {
+      "word": " without",
+      "start": 10.22,
+      "end": 10.62
+    },
+    {
+      "word": " a",
+      "start": 10.62,
+      "end": 10.78
+    },
+    {
+      "word": " human",
+      "start": 10.78,
+      "end": 11.02
+    },
+    {
+      "word": " writing",
+      "start": 11.02,
+      "end": 11.42
+    },
+    {
+      "word": " the",
+      "start": 11.42,
+      "end": 11.64
+    },
+    {
+      "word": " code.",
+      "start": 11.64,
+      "end": 11.94
+    },
+    {
+      "word": " I",
+      "start": 12.32,
+      "end": 13.12
+    },
+    {
+      "word": " Read",
+      "start": 13.12,
+      "end": 13.26
+    },
+    {
+      "word": " the",
+      "start": 13.26,
+      "end": 13.46
+    },
+    {
+      "word": " write",
+      "start": 13.46,
+      "end": 13.6
+    },
+    {
+      "word": "-up",
+      "start": 13.6,
+      "end": 13.88
+    },
+    {
+      "word": " here.",
+      "start": 13.88,
+      "end": 14.54
+    },
+    {
+      "word": " It",
+      "start": 14.68,
+      "end": 14.74
+    },
+    {
+      "word": " is",
+      "start": 14.74,
+      "end": 14.9
+    },
+    {
+      "word": " in",
+      "start": 14.9,
+      "end": 15.02
+    },
+    {
+      "word": " simple",
+      "start": 15.02,
+      "end": 15.32
+    },
+    {
+      "word": " words",
+      "start": 15.32,
+      "end": 15.76
+    },
+    {
+      "word": " a",
+      "start": 15.76,
+      "end": 16.8
+    },
+    {
+      "word": " score",
+      "start": 18.4,
+      "end": 18.72
+    },
+    {
+      "word": " on",
+      "start": 18.72,
+      "end": 18.94
+    },
+    {
+      "word": " 27",
+      "start": 18.94,
+      "end": 19.34
+    },
+    {
+      "word": " tasks.",
+      "start": 19.34,
+      "end": 20.02
+    },
+    {
+      "word": " The",
+      "start": 20.26,
+      "end": 20.56
+    },
+    {
+      "word": " agents",
+      "start": 20.56,
+      "end": 20.96
+    },
+    {
+      "word": " never",
+      "start": 20.96,
+      "end": 21.62
+    },
+    {
+      "word": " saw",
+      "start": 21.62,
+      "end": 22.08
+    },
+    {
+      "word": " 31",
+      "start": 24.22,
+      "end": 25.42
+    },
+    {
+      "word": "%",
+      "start": 25.42,
+      "end": 25.98
+    },
+    {
+      "word": " was",
+      "start": 25.98,
+      "end": 27.16
+    },
+    {
+      "word": " the",
+      "start": 27.16,
+      "end": 27.56
+    },
+    {
+      "word": " score",
+      "start": 27.56,
+      "end": 28.44
+    },
+    {
+      "word": " before",
+      "start": 29.32,
+      "end": 29.74
+    },
+    {
+      "word": " they",
+      "start": 29.74,
+      "end": 30.32
+    },
+    {
+      "word": " used",
+      "start": 30.32,
+      "end": 31.3
+    },
+    {
+      "word": " the",
+      "start": 31.3,
+      "end": 31.54
+    },
+    {
+      "word": " Swam",
+      "start": 31.54,
+      "end": 31.96
+    },
+    {
+      "word": " and",
+      "start": 31.96,
+      "end": 32.36
+    },
+    {
+      "word": " and",
+      "start": 32.36,
+      "end": 33.18
+    },
+    {
+      "word": " After",
+      "start": 33.86,
+      "end": 34.5
+    },
+    {
+      "word": " two",
+      "start": 34.5,
+      "end": 35.06
+    },
+    {
+      "word": " days",
+      "start": 35.06,
+      "end": 35.26
+    },
+    {
+      "word": " after",
+      "start": 35.26,
+      "end": 35.52
+    },
+    {
+      "word": " using",
+      "start": 35.52,
+      "end": 35.84
+    },
+    {
+      "word": " the",
+      "start": 35.84,
+      "end": 36.0
+    },
+    {
+      "word": " Swam",
+      "start": 36.0,
+      "end": 36.3
+    },
+    {
+      "word": " it",
+      "start": 36.3,
+      "end": 36.48
+    },
+    {
+      "word": " was",
+      "start": 36.48,
+      "end": 36.72
+    },
+    {
+      "word": " 42",
+      "start": 36.72,
+      "end": 37.32
+    },
+    {
+      "word": "%",
+      "start": 37.32,
+      "end": 37.76
+    },
+    {
+      "word": " So",
+      "start": 38.48,
+      "end": 38.96
+    },
+    {
+      "word": " the",
+      "start": 38.96,
+      "end": 39.14
+    },
+    {
+      "word": " score",
+      "start": 39.14,
+      "end": 39.5
+    },
+    {
+      "word": " moving",
+      "start": 39.5,
+      "end": 40.26
+    },
+    {
+      "word": " from",
+      "start": 40.26,
+      "end": 40.6
+    },
+    {
+      "word": " 31",
+      "start": 40.6,
+      "end": 41.26
+    },
+    {
+      "word": "%",
+      "start": 41.26,
+      "end": 41.68
+    },
+    {
+      "word": " to",
+      "start": 41.68,
+      "end": 41.92
+    },
+    {
+      "word": " 42",
+      "start": 41.92,
+      "end": 42.32
+    },
+    {
+      "word": "%",
+      "start": 42.32,
+      "end": 43.02
+    },
+    {
+      "word": " Still",
+      "start": 43.02,
+      "end": 44.0
+    },
+    {
+      "word": " short,",
+      "start": 44.0,
+      "end": 44.38
+    },
+    {
+      "word": " of",
+      "start": 44.62,
+      "end": 44.94
+    },
+    {
+      "word": " course,",
+      "start": 44.94,
+      "end": 45.24
+    },
+    {
+      "word": " there",
+      "start": 45.34,
+      "end": 45.7
+    },
+    {
+      "word": " was",
+      "start": 45.7,
+      "end": 45.94
+    },
+    {
+      "word": " a",
+      "start": 45.94,
+      "end": 46.14
+    },
+    {
+      "word": " space",
+      "start": 46.14,
+      "end": 46.68
+    },
+    {
+      "word": " for",
+      "start": 46.68,
+      "end": 46.98
+    },
+    {
+      "word": " improvement",
+      "start": 46.98,
+      "end": 47.4
+    },
+    {
+      "word": " The",
+      "start": 48.26,
+      "end": 48.9
+    },
+    {
+      "word": " setup",
+      "start": 48.9,
+      "end": 49.2
+    },
+    {
+      "word": " looks",
+      "start": 49.2,
+      "end": 49.48
+    },
+    {
+      "word": " like",
+      "start": 49.48,
+      "end": 49.78
+    },
+    {
+      "word": " this",
+      "start": 49.78,
+      "end": 50.12
+    },
+    {
+      "word": " The",
+      "start": 50.12,
+      "end": 50.96
+    },
+    {
+      "word": " 10",
+      "start": 50.96,
+      "end": 51.2
+    },
+    {
+      "word": " AI",
+      "start": 51.2,
+      "end": 51.42
+    },
+    {
+      "word": " agents",
+      "start": 51.42,
+      "end": 51.8
+    },
+    {
+      "word": " work",
+      "start": 51.8,
+      "end": 52.06
+    },
+    {
+      "word": " together",
+      "start": 52.06,
+      "end": 52.5
+    },
+    {
+      "word": " for",
+      "start": 52.5,
+      "end": 52.74
+    },
+    {
+      "word": " two",
+      "start": 52.74,
+      "end": 52.96
+    },
+    {
+      "word": " days.",
+      "start": 52.96,
+      "end": 53.26
+    },
+    {
+      "word": " They",
+      "start": 53.3,
+      "end": 53.94
+    },
+    {
+      "word": " shared",
+      "start": 53.94,
+      "end": 54.28
+    },
+    {
+      "word": " one",
+      "start": 54.28,
+      "end": 54.52
+    },
+    {
+      "word": " message",
+      "start": 54.52,
+      "end": 54.88
+    },
+    {
+      "word": " board.",
+      "start": 54.88,
+      "end": 55.24
+    },
+    {
+      "word": " They",
+      "start": 55.42,
+      "end": 55.74
+    },
+    {
+      "word": " could",
+      "start": 55.74,
+      "end": 55.94
+    },
+    {
+      "word": " read",
+      "start": 55.94,
+      "end": 56.24
+    },
+    {
+      "word": " each",
+      "start": 56.24,
+      "end": 56.9
+    },
+    {
+      "word": " other's",
+      "start": 56.9,
+      "end": 57.24
+    },
+    {
+      "word": " post",
+      "start": 57.24,
+      "end": 57.5
+    },
+    {
+      "word": " They",
+      "start": 58.3,
+      "end": 58.78
+    },
+    {
+      "word": " had",
+      "start": 58.78,
+      "end": 59.02
+    },
+    {
+      "word": " one",
+      "start": 59.02,
+      "end": 59.34
+    },
+    {
+      "word": " rule",
+      "start": 59.34,
+      "end": 59.66
+    },
+    {
+      "word": " a",
+      "start": 59.66,
+      "end": 60.0
+    },
+    {
+      "word": " change",
+      "start": 60.0,
+      "end": 60.22
+    },
+    {
+      "word": " only",
+      "start": 60.22,
+      "end": 60.52
+    },
+    {
+      "word": " gets",
+      "start": 60.52,
+      "end": 60.84
+    },
+    {
+      "word": " merged",
+      "start": 60.84,
+      "end": 61.16
+    },
+    {
+      "word": " if",
+      "start": 61.16,
+      "end": 61.88
+    },
+    {
+      "word": " it",
+      "start": 61.88,
+      "end": 62.12
+    },
+    {
+      "word": " passes",
+      "start": 62.12,
+      "end": 62.44
+    },
+    {
+      "word": " a",
+      "start": 62.44,
+      "end": 62.74
+    },
+    {
+      "word": " test",
+      "start": 62.74,
+      "end": 63.04
+    },
+    {
+      "word": " No",
+      "start": 63.04,
+      "end": 64.06
+    },
+    {
+      "word": " human",
+      "start": 64.06,
+      "end": 64.4
+    },
+    {
+      "word": " wrote",
+      "start": 64.4,
+      "end": 64.68
+    },
+    {
+      "word": " the",
+      "start": 64.68,
+      "end": 64.88
+    },
+    {
+      "word": " fixes",
+      "start": 64.88,
+      "end": 65.2
+    },
+    {
+      "word": " the",
+      "start": 65.2,
+      "end": 65.74
+    },
+    {
+      "word": " agents",
+      "start": 65.74,
+      "end": 66.16
+    },
+    {
+      "word": " Proposed",
+      "start": 66.9,
+      "end": 67.42
+    },
+    {
+      "word": " 27",
+      "start": 67.42,
+      "end": 67.92
+    },
+    {
+      "word": " changes",
+      "start": 67.92,
+      "end": 68.34
+    },
+    {
+      "word": " only",
+      "start": 68.34,
+      "end": 68.82
+    },
+    {
+      "word": " three",
+      "start": 68.82,
+      "end": 69.12
+    },
+    {
+      "word": " were",
+      "start": 69.12,
+      "end": 69.36
+    },
+    {
+      "word": " merged",
+      "start": 69.36,
+      "end": 69.82
+    },
+    {
+      "word": " in",
+      "start": 69.82,
+      "end": 70.6
+    },
+    {
+      "word": " total.",
+      "start": 70.6,
+      "end": 70.96
+    },
+    {
+      "word": " They",
+      "start": 71.24,
+      "end": 71.92
+    },
+    {
+      "word": " were",
+      "start": 71.92,
+      "end": 72.28
+    },
+    {
+      "word": " 676",
+      "start": 73.88,
+      "end": 74.56
+    },
+    {
+      "word": " posts",
+      "start": 74.56,
+      "end": 75.0
+    },
+    {
+      "word": " Finally",
+      "start": 76.56,
+      "end": 77.24
+    },
+    {
+      "word": " the",
+      "start": 77.24,
+      "end": 77.52
+    },
+    {
+      "word": " results",
+      "start": 77.52,
+      "end": 77.92
+    },
+    {
+      "word": " it",
+      "start": 77.92,
+      "end": 78.1
+    },
+    {
+      "word": " looks",
+      "start": 78.1,
+      "end": 78.38
+    },
+    {
+      "word": " like",
+      "start": 78.38,
+      "end": 78.64
+    },
+    {
+      "word": " this",
+      "start": 78.64,
+      "end": 78.94
+    },
+    {
+      "word": " Their",
+      "start": 78.94,
+      "end": 79.98
+    },
+    {
+      "word": " score",
+      "start": 79.98,
+      "end": 80.74
+    },
+    {
+      "word": " on",
+      "start": 80.74,
+      "end": 81.0
+    },
+    {
+      "word": " 27",
+      "start": 81.0,
+      "end": 81.34
+    },
+    {
+      "word": " unseen",
+      "start": 81.34,
+      "end": 81.88
+    },
+    {
+      "word": " tasks",
+      "start": 81.88,
+      "end": 82.34
+    },
+    {
+      "word": " went",
+      "start": 82.34,
+      "end": 82.62
+    },
+    {
+      "word": " from",
+      "start": 82.62,
+      "end": 82.88
+    },
+    {
+      "word": " 31",
+      "start": 82.88,
+      "end": 83.24
+    },
+    {
+      "word": "%",
+      "start": 83.24,
+      "end": 83.66
+    },
+    {
+      "word": " to",
+      "start": 83.66,
+      "end": 83.88
+    },
+    {
+      "word": " 42",
+      "start": 83.88,
+      "end": 84.22
+    },
+    {
+      "word": "%",
+      "start": 84.22,
+      "end": 84.7
+    },
+    {
+      "word": " The",
+      "start": 85.74,
+      "end": 86.38
+    },
+    {
+      "word": " best",
+      "start": 86.38,
+      "end": 86.82
+    },
+    {
+      "word": " single",
+      "start": 86.82,
+      "end": 87.4
+    },
+    {
+      "word": " idea",
+      "start": 87.4,
+      "end": 87.76
+    },
+    {
+      "word": " Scored",
+      "start": 88.3,
+      "end": 88.82
+    },
+    {
+      "word": " 60",
+      "start": 88.82,
+      "end": 89.26
+    },
+    {
+      "word": "%",
+      "start": 89.26,
+      "end": 89.68
+    },
+    {
+      "word": " but",
+      "start": 89.68,
+      "end": 90.2
+    },
+    {
+      "word": " it",
+      "start": 90.2,
+      "end": 90.44
+    },
+    {
+      "word": " failed",
+      "start": 90.44,
+      "end": 90.86
+    },
+    {
+      "word": " by",
+      "start": 90.86,
+      "end": 91.44
+    },
+    {
+      "word": " one",
+      "start": 91.44,
+      "end": 91.66
+    },
+    {
+      "word": " test",
+      "start": 91.66,
+      "end": 91.94
+    },
+    {
+      "word": " run.",
+      "start": 91.94,
+      "end": 92.18
+    },
+    {
+      "word": " So",
+      "start": 92.8,
+      "end": 92.82
+    },
+    {
+      "word": " it",
+      "start": 92.82,
+      "end": 92.96
+    },
+    {
+      "word": " never",
+      "start": 92.96,
+      "end": 93.2
+    },
+    {
+      "word": " got",
+      "start": 93.2,
+      "end": 93.42
+    },
+    {
+      "word": " merged",
+      "start": 93.42,
+      "end": 93.82
+    },
+    {
+      "word": " a",
+      "start": 93.82,
+      "end": 94.14
+    },
+    {
+      "word": " Normal",
+      "start": 95.18,
+      "end": 95.48
+    },
+    {
+      "word": " rule",
+      "start": 95.48,
+      "end": 95.82
+    },
+    {
+      "word": " using",
+      "start": 95.82,
+      "end": 96.22
+    },
+    {
+      "word": " the",
+      "start": 96.22,
+      "end": 96.5
+    },
+    {
+      "word": " same",
+      "start": 96.5,
+      "end": 97.0
+    },
+    {
+      "word": " model",
+      "start": 97.0,
+      "end": 97.4
+    },
+    {
+      "word": " score",
+      "start": 97.4,
+      "end": 97.84
+    },
+    {
+      "word": " 63",
+      "start": 97.84,
+      "end": 98.4
+    },
+    {
+      "word": "%",
+      "start": 98.4,
+      "end": 98.84
+    },
+    {
+      "word": " so",
+      "start": 98.84,
+      "end": 99.14
+    },
+    {
+      "word": " Swam",
+      "start": 99.14,
+      "end": 99.46
+    },
+    {
+      "word": " did",
+      "start": 99.46,
+      "end": 99.66
+    },
+    {
+      "word": " not",
+      "start": 99.66,
+      "end": 99.88
+    },
+    {
+      "word": " beat",
+      "start": 99.88,
+      "end": 100.14
+    },
+    {
+      "word": " it",
+      "start": 100.14,
+      "end": 100.46
+    },
+    {
+      "word": " So",
+      "start": 101.46,
+      "end": 102.1
+    },
+    {
+      "word": " what",
+      "start": 102.1,
+      "end": 102.32
+    },
+    {
+      "word": " went",
+      "start": 102.32,
+      "end": 102.5
+    },
+    {
+      "word": " wrong",
+      "start": 102.5,
+      "end": 102.78
+    },
+    {
+      "word": " scores",
+      "start": 102.78,
+      "end": 103.1
+    },
+    {
+      "word": " move",
+      "start": 103.1,
+      "end": 103.64
+    },
+    {
+      "word": " by",
+      "start": 103.64,
+      "end": 103.88
+    },
+    {
+      "word": " about",
+      "start": 103.88,
+      "end": 104.1
+    },
+    {
+      "word": " 5",
+      "start": 104.1,
+      "end": 104.36
+    },
+    {
+      "word": ".6",
+      "start": 104.36,
+      "end": 104.72
+    },
+    {
+      "word": "%",
+      "start": 104.72,
+      "end": 105.08
+    },
+    {
+      "word": " on",
+      "start": 105.08,
+      "end": 105.32
+    },
+    {
+      "word": " their",
+      "start": 105.32,
+      "end": 105.48
+    },
+    {
+      "word": " own",
+      "start": 105.48,
+      "end": 105.72
+    },
+    {
+      "word": " small",
+      "start": 105.72,
+      "end": 106.3
+    },
+    {
+      "word": " wins",
+      "start": 106.3,
+      "end": 106.62
+    },
+    {
+      "word": " were",
+      "start": 106.62,
+      "end": 106.86
+    },
+    {
+      "word": " often",
+      "start": 106.86,
+      "end": 107.2
+    },
+    {
+      "word": " just",
+      "start": 107.2,
+      "end": 107.44
+    },
+    {
+      "word": " noise",
+      "start": 107.44,
+      "end": 107.86
+    },
+    {
+      "word": " Three",
+      "start": 107.86,
+      "end": 108.52
+    },
+    {
+      "word": " to",
+      "start": 108.52,
+      "end": 108.66
+    },
+    {
+      "word": " four",
+      "start": 108.66,
+      "end": 108.88
+    },
+    {
+      "word": " agents",
+      "start": 108.88,
+      "end": 109.18
+    },
+    {
+      "word": " was",
+      "start": 109.18,
+      "end": 109.46
+    },
+    {
+      "word": " enough",
+      "start": 109.46,
+      "end": 109.76
+    },
+    {
+      "word": " more",
+      "start": 109.76,
+      "end": 110.24
+    },
+    {
+      "word": " agents",
+      "start": 110.24,
+      "end": 110.56
+    },
+    {
+      "word": " did",
+      "start": 110.56,
+      "end": 110.76
+    },
+    {
+      "word": " not",
+      "start": 110.76,
+      "end": 110.94
+    },
+    {
+      "word": " help",
+      "start": 110.94,
+      "end": 111.28
+    },
+    {
+      "word": " So",
+      "start": 111.28,
+      "end": 111.72
+    },
+    {
+      "word": " what",
+      "start": 111.72,
+      "end": 112.74
+    },
+    {
+      "word": " is",
+      "start": 112.74,
+      "end": 112.86
+    },
+    {
+      "word": " the",
+      "start": 112.86,
+      "end": 112.96
+    },
+    {
+      "word": " final",
+      "start": 112.96,
+      "end": 113.26
+    },
+    {
+      "word": " take",
+      "start": 113.26,
+      "end": 113.6
+    },
+    {
+      "word": " away",
+      "start": 113.6,
+      "end": 113.82
+    },
+    {
+      "word": " from",
+      "start": 113.82,
+      "end": 114.08
+    },
+    {
+      "word": " this",
+      "start": 114.08,
+      "end": 114.38
+    },
+    {
+      "word": " is",
+      "start": 114.38,
+      "end": 114.8
+    },
+    {
+      "word": " No",
+      "start": 118.26,
+      "end": 118.74
+    },
+    {
+      "word": " matter",
+      "start": 118.74,
+      "end": 118.98
+    },
+    {
+      "word": " how",
+      "start": 118.98,
+      "end": 119.28
+    },
+    {
+      "word": " many",
+      "start": 119.28,
+      "end": 119.52
+    },
+    {
+      "word": " agents",
+      "start": 119.52,
+      "end": 120.24
+    },
+    {
+      "word": " you",
+      "start": 120.24,
+      "end": 120.8
+    },
+    {
+      "word": " have",
+      "start": 120.8,
+      "end": 121.26
+    },
+    {
+      "word": " Agents",
+      "start": 122.5,
+      "end": 123.1
+    },
+    {
+      "word": " is",
+      "start": 123.1,
+      "end": 123.3
+    },
+    {
+      "word": " not",
+      "start": 123.3,
+      "end": 123.5
+    },
+    {
+      "word": " the",
+      "start": 123.5,
+      "end": 123.74
+    },
+    {
+      "word": " answer",
+      "start": 123.74,
+      "end": 123.96
+    },
+    {
+      "word": " a",
+      "start": 123.96,
+      "end": 124.26
+    },
+    {
+      "word": " clear",
+      "start": 124.26,
+      "end": 124.5
+    },
+    {
+      "word": " rule",
+      "start": 124.5,
+      "end": 124.84
+    },
+    {
+      "word": " for",
+      "start": 124.84,
+      "end": 125.22
+    },
+    {
+      "word": " what",
+      "start": 125.22,
+      "end": 125.84
+    },
+    {
+      "word": " the",
+      "start": 125.84,
+      "end": 126.2
+    },
+    {
+      "word": " Counts",
+      "start": 127.1,
+      "end": 127.7
+    },
+    {
+      "word": " has",
+      "start": 127.7,
+      "end": 127.82
+    },
+    {
+      "word": " done",
+      "start": 127.82,
+      "end": 128.18
+    },
+    {
+      "word": " what",
+      "start": 128.18,
+      "end": 128.48
+    },
+    {
+      "word": " counts",
+      "start": 128.48,
+      "end": 128.8
+    },
+    {
+      "word": " has",
+      "start": 128.8,
+      "end": 128.96
+    },
+    {
+      "word": " done",
+      "start": 128.96,
+      "end": 129.16
+    },
+    {
+      "word": " it",
+      "start": 129.16,
+      "end": 129.34
+    },
+    {
+      "word": " matters",
+      "start": 129.34,
+      "end": 129.66
+    },
+    {
+      "word": " most",
+      "start": 129.66,
+      "end": 130.06
+    },
+    {
+      "word": " more",
+      "start": 130.06,
+      "end": 130.62
+    },
+    {
+      "word": " than",
+      "start": 130.62,
+      "end": 130.84
+    },
+    {
+      "word": " the",
+      "start": 130.84,
+      "end": 130.94
+    },
+    {
+      "word": " number",
+      "start": 130.94,
+      "end": 131.14
+    },
+    {
+      "word": " of",
+      "start": 131.14,
+      "end": 131.3
+    },
+    {
+      "word": " focus.",
+      "start": 131.3,
+      "end": 131.64
+    },
+    {
+      "word": " Thank",
+      "start": 131.92,
+      "end": 132.48
+    },
+    {
+      "word": " you",
+      "start": 132.48,
+      "end": 132.8
+    }
+  ]
+}

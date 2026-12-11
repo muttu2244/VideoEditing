@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><style>
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; width: 1920px; height: 1080px; overflow: hidden; }
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #ffffff;
+  background:
+    radial-gradient(62% 50% at 63% 42%, #0c1a2f 0%, rgba(12,26,47,0) 68%),
+    radial-gradient(46% 40% at 9% 92%, #0a1e35 0%, rgba(10,30,53,0) 74%),
+    #081828;
+}
+.vignette {
+  position: absolute; inset: 0;
+  background: radial-gradient(120% 96% at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.55) 100%);
+}
+.meta {
+  position: absolute; right: 107px; top: 62px;
+  color: #46566c; font-size: 17px; font-weight: 600; letter-spacing: 4px;
+}
+.progress { position: absolute; left: 0; bottom: 0; height: 4px; background: #7fdcc0; opacity: 0.32; }
+.content { position: absolute; left: 107px; top: 104px; width: 1650px; }
+.eyebrow { color: #7fdcc0; font-size: 20px; font-weight: 600; letter-spacing: 6px; text-transform: uppercase; }
+h1 { margin: 22px 0 0 0; font-size: 70px; line-height: 1.1; font-weight: 700; letter-spacing: -1.5px; }
+.sub { margin-top: 18px; font-size: 30px; line-height: 1.42; color: #9aa8b8; max-width: 1440px; }
+.stage { position: absolute; left: 107px; top: 430px; width: 1706px; height: 450px; display: flex; flex-direction: column; justify-content: center; }
+.glyph { position: absolute; right: 96px; bottom: 118px; width: 210px; height: 210px; opacity: 0.13; }
+.stage.center { text-align: center; }
+.rule { width: 124px; height: 5px; background: #e8a33d; border-radius: 3px; }
+
+/* token pills */
+.tokrow { display: flex; align-items: center; gap: 16px; flex-wrap: nowrap; }
+.tok {
+  background: #12233a; border: 1px solid rgba(127,220,192,0.22); border-radius: 14px;
+  padding: 20px 30px; font-size: 34px; font-weight: 600; color: #eef4fb; white-space: nowrap;
+}
+.tok.hl { background: #e8a33d; border-color: #e8a33d; color: #1d1206; box-shadow: 0 14px 34px rgba(232,163,61,0.26); }
+.tok.dim { opacity: 0.42; }
+.tok.ghost { background: transparent; border-style: dashed; color: #7d8ea3; }
+.arrow { color: #7fdcc0; font-size: 34px; padding: 0 6px; }
+.arrow.solid { color: #e8a33d; }
+.note { margin-top: 30px; color: #e8a33d; font-size: 27px; font-weight: 600; }
+.note.muted { color: #8494a8; font-weight: 400; }
+
+/* panels and grids */
+.panel {
+  background: #0c1a2d; border: 1px solid rgba(127,220,192,0.26); border-radius: 22px;
+  padding: 30px 34px;
+}
+.panel .lbl { color: #7fdcc0; font-size: 17px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.card {
+  background: #0c1a2d; border: 1px solid rgba(127,220,192,0.24); border-radius: 22px;
+  padding: 30px 32px 34px 32px; min-height: 200px;
+}
+.card .k { color: #7fdcc0; font-size: 17px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; }
+.card .v { margin-top: 20px; font-size: 30px; line-height: 1.35; color: #e6edf6; }
+.card .v em { color: #e8a33d; font-style: normal; font-weight: 600; }
+.card.amber { border-color: rgba(232,163,61,0.42); }
+
+/* kv tiles */
+.kvrow { display: flex; align-items: flex-end; gap: 14px; }
+.kv { width: 62px; height: 84px; border-radius: 14px; background: #e8a33d; }
+.kv.b { background: #7fdcc0; }
+.kv.new { height: 104px; box-shadow: 0 12px 28px rgba(232,163,61,0.3); }
+.kv.dim { background: #2c3f5c; }
+.kv.ghost { background: transparent; border: 1px dashed #3c4f68; }
+
+/* bars */
+.bars { display: flex; flex-direction: column; gap: 22px; }
+.bar { display: grid; grid-template-columns: 300px 1fr 110px; align-items: center; gap: 24px; }
+.bar .lbl { color: #b9c6d6; font-size: 25px; }
+.bar .t { height: 22px; background: #16263c; border-radius: 11px; overflow: hidden; }
+.bar .f { height: 100%; border-radius: 11px; background: #7fdcc0; }
+.bar .f.amber { background: #e8a33d; }
+.bar .n { color: #7fdcc0; font-size: 24px; font-weight: 600; text-align: right; }
+
+/* numbered steps */
+.steps { display: flex; align-items: stretch; gap: 18px; }
+.step {
+  flex: 1; background: #0c1a2d; border: 1px solid rgba(127,220,192,0.18); border-radius: 20px;
+  padding: 26px 26px 30px 26px;
+}
+.step.on { border-color: rgba(232,163,61,0.75); background: #131e2c; box-shadow: 0 16px 40px rgba(232,163,61,0.12); }
+.step .n {
+  width: 46px; height: 46px; border-radius: 50%; background: #22344b; color: #cfe0f0;
+  font-size: 22px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.step.on .n { background: #e8a33d; color: #1d1206; }
+.step .t { margin-top: 20px; font-size: 27px; font-weight: 600; line-height: 1.25; }
+.step .d { margin-top: 12px; font-size: 21px; line-height: 1.4; color: #8d9db0; }
+
+/* stat */
+.stat .big { font-size: 132px; font-weight: 700; letter-spacing: -4px; line-height: 1; }
+.stat .big em { color: #e8a33d; font-style: normal; }
+.stat .cap { margin-top: 22px; font-size: 28px; color: #9aa8b8; max-width: 1180px; line-height: 1.4; }
+
+/* chips */
+.chips { display: flex; gap: 14px; flex-wrap: wrap; }
+.chip {
+  border: 1px solid rgba(127,220,192,0.3); background: #0e1e31; color: #dbe6f2;
+  border-radius: 999px; padding: 14px 26px; font-size: 24px; font-weight: 500;
+}
+.chip.on { background: #e8a33d; border-color: #e8a33d; color: #1d1206; font-weight: 600; }
+
+/* layer rows */
+.layers { display: flex; flex-direction: column; gap: 14px; }
+.layer { display: flex; align-items: center; gap: 20px; }
+.layer .ln { width: 150px; color: #7f90a5; font-size: 21px; letter-spacing: 2px; }
+
+/* two columns */
+.col .h { color: #7fdcc0; font-size: 17px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; }
+.col p { margin: 16px 0 0 0; font-size: 27px; line-height: 1.42; color: #c2cfdd; }
+.col p em { color: #e8a33d; font-style: normal; font-weight: 600; }
+.col.bad .h { color: #e8a33d; }
+
+/* quotes / statements */
+.statement { font-size: 46px; line-height: 1.34; color: #dfe8f2; max-width: 1300px; font-weight: 400; }
+.statement em { color: #e8a33d; font-style: normal; font-weight: 600; }
+</style></head>
+<body>
+<div class="vignette"></div>
+<div class="meta">KV CACHE &nbsp;&middot;&nbsp; 10 / 40</div>
+<div class="content">
+  <div class="eyebrow">The insight</div>
+  <h1>Earlier tokens don't change</h1>
+  <div class="sub">Generation is left to right: once a token is written, its K and V stay exactly the same.</div>
+</div>
+<div class="stage"><div class="tokrow"><div class="tok">Explain</div><div class="tok">this</div><div class="tok">idea</div><div class="tok">clearly</div><div class="tok dim">&hellip;</div></div><div class="note">Fixed for the rest of the answer &mdash; so why compute them twice?</div></div>
+<svg class="glyph" viewBox="0 0 300 300" fill="none">
+  <rect x="6" y="96" width="66" height="66" rx="14" fill="#e8a33d"/>
+  <rect x="86" y="96" width="66" height="66" rx="14" fill="#7fdcc0"/>
+  <rect x="166" y="96" width="66" height="66" rx="14" fill="#e8a33d"/>
+  <rect x="246" y="96" width="48" height="66" rx="14" fill="#2c3f5c"/>
+  <rect x="46" y="186" width="66" height="66" rx="14" fill="#2c3f5c"/>
+  <rect x="126" y="186" width="66" height="66" rx="14" fill="#7fdcc0"/>
+  <rect x="206" y="186" width="66" height="66" rx="14" fill="#e8a33d"/>
+</svg>
+<div class="progress" style="width:25.0%"></div>
+</body></html>

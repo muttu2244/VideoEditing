@@ -1,0 +1,5 @@
+transcribing WIN_20261207_00_43_07_Pro.mp4 with faster-whisper 'small' (first run downloads the model) ...
+decoded 133.6s of audio
+
+279 words, 26 segments, speech ends at 132.8s of 133.61s
+wrote C:\Projects\VideoEditing\out\new\transcript.json and C:\Projects\VideoEditing\out\new\transcript.md

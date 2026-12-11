@@ -1,0 +1,29 @@
+[1/5] end card png
+374934 bytes written to file C:\Projects\VideoEditing\out\endcard.png
+[2/5] end card clip (4s, silent, fade in)
+[3/5] main body: burn captions + master audio
+[4/5] concat body + end card
+[5/5] verify
+codec_name=h264
+width=1920
+height=1080
+r_frame_rate=25/1
+codec_name=aac
+sample_rate=48000
+channels=2
+r_frame_rate=0/0
+duration=266.121333
+size=24365085
+    Threshold: -25.0 LUFS
+
+  Loudness range:
+    LRA:         2.9 LU
+    Threshold: -35.2 LUFS
+    LRA low:   -16.7 LUFS
+    LRA high:  -13.8 LUFS
+
+  True peak:
+    Peak:       -3.7 dBFS
+[out#0/null @ 0000023fb5275340] video:0KiB audio:49888KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:04:26.13 bitrate=N/A speed=33.3x    
+DONE

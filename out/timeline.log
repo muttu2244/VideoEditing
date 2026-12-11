@@ -1,0 +1,4 @@
+ffmpeg -hide_banner -loglevel error -y -i C:\Projects\VideoEditing\out\wardrobe\presenter.mp4 -loop 1 -framerate 25 -t 12.28 -i C:\Projects\VideoEditing\out\deck\mask.png -loop 1 -framerate 25 -t 12.28 -i C:\Projects\VideoEditing\out\deck\intro_bg.png -i C:\Projects\VideoEditing\input\final.mp4 -loo ...
+body written: C:\Projects\VideoEditing\out\_body.mp4
+master written: C:\Projects\VideoEditing\out\final-master.mp4
+exit=0
